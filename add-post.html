@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8" />
+  <title>Add New Post</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  </head>
+  <body>
+
+  <form id="addPostForm" class="formAdd">
+      <h1>Add New Post</h1>
+
+    <label>Title:</label>
+    <input type="text" id="title" required />
+
+    <label>Body:</label>
+    <textarea id="body" rows="5" required></textarea>
+
+    <label>User ID:</label>
+    <select id="userId">
+            <option value="" disabled>select user name</option>
+    </select>
+
+    <br>
+    <input type="submit" value="Add Post" />
+  </form>
+
+  <script src="./assets/js/add-post.js">
+
+  </script>
+
+  </body>
+</html>
